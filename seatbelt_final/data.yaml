@@ -1,0 +1,5 @@
+path: /project/train/src_repo/dataset
+train: images/train
+val: images/val
+nc: 3
+names: ['wear_belt', 'no_wear_belt', 'unknown_wear_belt']
